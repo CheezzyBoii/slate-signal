@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cheezzyboii.github.io/slate-signal/sitemap.xml
