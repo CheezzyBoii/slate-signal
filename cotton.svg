@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="360" viewBox="0 0 360 360">
+  <defs>
+    <filter id="c-cloud" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.011" numOctaves="3" seed="11" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.86  0 0 0 0 0.79  0 0 0 0 0.68  0 0 0 0.30 0"/>
+    </filter>
+    <filter id="c-grain" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves="2" seed="5" stitchTiles="stitch"/>
+      <feColorMatrix values="0 0 0 0 0.30  0 0 0 0 0.24  0 0 0 0 0.18  0 0 0 1.1 -0.34"/>
+    </filter>
+  </defs>
+  <rect width="360" height="360" filter="url(#c-cloud)" opacity="0.2"/>
+  <rect width="360" height="360" filter="url(#c-grain)" opacity="0.3"/>
+  <g fill="none" stroke="#8f7b63" stroke-width="0.55" stroke-linecap="round" opacity="0.22">
+    <path d="M22 36 l15 5"/><path d="M121 20 l10 8"/><path d="M208 62 l16 -6"/><path d="M63 96 l6 14"/>
+    <path d="M166 108 l-12 9"/><path d="M286 34 l12 -7"/><path d="M328 118 l-15 5"/><path d="M41 172 l14 4"/>
+    <path d="M132 190 l-9 11"/><path d="M232 164 l15 6"/><path d="M304 212 l-10 12"/><path d="M78 248 l16 -4"/>
+    <path d="M186 262 l9 -13"/><path d="M268 286 l13 7"/><path d="M26 310 l12 -8"/><path d="M118 330 l14 5"/>
+    <path d="M334 326 l-8 -12"/><path d="M216 350 l12 -6"/><path d="M154 40 l-4 15"/><path d="M348 262 l-14 -5"/>
+    <path d="M96 148 l7 12"/><path d="M246 112 l12 9"/><path d="M14 232 l11 -8"/><path d="M292 158 l-6 13"/>
+  </g>
+</svg>
