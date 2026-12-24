@@ -50,7 +50,7 @@
           <span>Slate &amp; Signal</span>
         </a>
         <nav class="nav-links" aria-label="Primary">
-          <a href="#work">Work</a>
+          <a href="#checkup">Page check</a>
           <a href="#sprint">The sprint</a>
           <a href="#process">Process</a>
           <a href="#pricing">Pricing</a>
@@ -96,68 +96,58 @@
       </div>
     </section>
 
-    <!-- Work: the Pulseboard exhibit, laid on the desk straight after the promise -->
-    <section class="section work desk" id="work">
+    <!-- Page check: a live self-check of the visitor's own page -->
+    <section class="section checkup" id="checkup" aria-labelledby="checkup-title">
       <div class="container">
         <div class="split-head">
-          <h2>See the standard: Pulseboard.</h2>
-          <p class="head-note">A fictional product I designed end to end to show how a Launch Sprint looks: sharp positioning, conversion copy, and one obvious next step.</p>
+          <h2 id="checkup-title">Five seconds. Four checks. One clear next step.</h2>
+          <p class="head-note">A quick read of your current page. Tick what is already true; nothing leaves your browser.</p>
         </div>
 
-        <figure class="brief stock">
-          <div class="brief-top">
-            <p class="brief-brand">Pulseboard</p>
+        <div class="checkup-grid">
+          <div class="checklist stock" role="group" aria-labelledby="checklist-title">
+            <h3 class="checklist-head" id="checklist-title">Five-second page check</h3>
+            <p class="checklist-lead">Tick each line that is already true on your page.</p>
+            <label class="check-row">
+              <input type="checkbox" data-check>
+              <span class="check-text">
+                <span class="check-q">A stranger can say what you sell after five seconds.</span>
+                <span class="check-hint">Clear promise, not a feature list.</span>
+              </span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" data-check>
+              <span class="check-text">
+                <span class="check-q">The page asks for one next step, not five.</span>
+                <span class="check-hint">One primary action, easy to find.</span>
+              </span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" data-check>
+              <span class="check-text">
+                <span class="check-q">Proof sits next to the claim, not three screens down.</span>
+                <span class="check-hint">A result, a demo, or a clear explanation.</span>
+              </span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" data-check>
+              <span class="check-text">
+                <span class="check-q">The page works on a phone without pinch-zooming.</span>
+                <span class="check-hint">Readable type and tap targets that do not collide.</span>
+              </span>
+            </label>
+            <button id="check-reset" class="text-link link-btn" type="button">Clear checks</button>
           </div>
-          <div class="brief-grid">
-            <div class="brief-copy">
-              <p class="brief-headline">Know what moved revenue. Before Monday.</p>
-              <p class="brief-text">One morning brief with the three numbers that moved, why, and what to do next.</p>
-            </div>
-            <div class="brief-stats">
-              <div class="stat">
-                <span class="stat-name">Net revenue</span>
-                <strong class="fig stat-big">$482.6K</strong>
-                <span class="stat-change fig">+18.4% vs plan</span>
-              </div>
-              <div class="stat">
-                <span class="stat-name">Margin recovered</span>
-                <strong class="fig stat-mid">+18%</strong>
-              </div>
-              <div class="stat">
-                <span class="stat-name">Saved per ops lead</span>
-                <strong class="fig stat-mid">6.2 hrs</strong>
-              </div>
-              <div class="stat">
-                <span class="stat-name">Faster response</span>
-                <strong class="fig stat-mid">3.1×</strong>
-              </div>
-            </div>
-          </div>
-          <div class="brief-foot">
-            <div class="brief-chart">
-              <p class="chart-name">Revenue vs plan</p>
-              <div class="chart" aria-hidden="true">
-                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              </div>
-            </div>
-            <p class="brief-strip"><span class="fig brief-time">07:02</span><span>AI brief. Promo margin is leaking in EU. 2 SKUs drove 71% of the gap.</span></p>
-          </div>
-        </figure>
 
-        <div class="work-notes">
-          <ul class="check-list">
-            <li>A hero with one clear promise and one obvious action</li>
-            <li>Product UI as proof, not decoration</li>
-            <li>Pricing and FAQ that answer objections</li>
-            <li>A fully responsive mobile artboard</li>
-          </ul>
-          <div class="work-close">
-            <p class="exhibit"><strong>Exhibit A.</strong> Fictional sample, illustrative metrics.</p>
-            <div class="work-actions">
-              <a class="btn btn--ink" href="https://www.figma.com/design/ch75EE7Up7U5yIy8VVZTM4?node-id=3-2" target="_blank" rel="noopener">Open the full sample</a>
-              <span class="colophon fig">Page 02 of the Figma file</span>
+          <aside class="check-result stock" aria-label="Your page check result">
+            <p class="check-score"><strong class="fig" id="check-count">0</strong><span class="fig check-total">/ 4</span></p>
+            <p class="check-verdict" id="check-verdict" role="status" aria-live="polite">Tick what is true on your page.</p>
+            <p class="check-advice" id="check-advice">Four quick checks. No email, no account, nothing sent.</p>
+            <div class="check-actions">
+              <a class="btn btn--ink" href="mailto:cheezzyboii@proton.me?subject=Free%20page%20teardown%20request&amp;body=My%20URL%3A%20%0AWhat%20we%20sell%3A%20%0AWho%20it's%20for%3A%20">Get a free teardown</a>
+              <a class="text-link" href="#sprint">See the Launch Sprint</a>
             </div>
-          </div>
+          </aside>
         </div>
       </div>
     </section>
@@ -266,24 +256,74 @@
             <p class="price-note">USDT (ERC-20) or invoice. 50% to start, 50% at handoff. Replies within 24 hours.</p>
           </div>
 
-          <aside class="addons" aria-label="Add-ons and free teardown">
-            <h3 class="addons-title">Add-ons</h3>
-            <article class="addon">
-              <div class="addon-head">
-                <h4>Pitch Deck Refresh</h4>
-                <strong class="fig addon-price">$295</strong>
+          <aside class="addons builder" aria-labelledby="builder-title">
+            <div class="builder-head">
+              <h3 class="addons-title" id="builder-title">Build your scope</h3>
+              <p class="builder-lead">Choose a rate and add-ons. The estimate updates before you send.</p>
+            </div>
+            <form id="builder-form" class="builder-form" novalidate>
+              <fieldset class="builder-group">
+                <legend class="builder-legend">Choose your rate</legend>
+                <div class="rate-grid">
+                  <label class="rate-option">
+                    <input type="radio" name="builder-rate" value="intro" checked>
+                    <span class="rate-copy">
+                      <span class="rate-name">Intro rate</span>
+                      <span class="rate-price fig">$295</span>
+                      <span class="rate-meta">First 3 clients. 2 slots open for January 2027.</span>
+                    </span>
+                  </label>
+                  <label class="rate-option">
+                    <input type="radio" name="builder-rate" value="standard">
+                    <span class="rate-copy">
+                      <span class="rate-name">Standard rate</span>
+                      <span class="rate-price fig">$495</span>
+                      <span class="rate-meta">Regular rate after the first 3 clients.</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+              <fieldset class="builder-group">
+                <legend class="builder-legend">Add-ons</legend>
+                <article class="addon addon--option">
+                  <div class="addon-head">
+                    <h4 class="addon-title"><input type="checkbox" id="addon-deck" name="builder-addon" value="deck" data-price="295"><label for="addon-deck">Pitch Deck Refresh</label></h4>
+                    <strong class="fig addon-price">$295</strong>
+                  </div>
+                  <p class="addon-meta">Add-on, 3 days</p>
+                  <p class="addon-desc" id="addon-deck-desc">Up to 10 slides, rewritten for clarity and designed to present.</p>
+                </article>
+                <article class="addon addon--option">
+                  <div class="addon-head">
+                    <h4 class="addon-title"><input type="checkbox" id="addon-brand" name="builder-addon" value="brand" data-price="350"><label for="addon-brand">Brand Starter Kit</label></h4>
+                    <strong class="fig addon-price">$350</strong>
+                  </div>
+                  <p class="addon-meta">Add-on, logo and tokens</p>
+                  <p class="addon-desc" id="addon-brand-desc">Logo polish, color tokens, type system, and social templates.</p>
+                </article>
+                <p class="builder-fine">Add-ons are billed 100% upfront. The sprint is split 50% to book, 50% at handoff.</p>
+              </fieldset>
+            </form>
+
+            <div class="quote-slip stock" id="quote-slip" role="group" aria-label="Scope estimate">
+              <div class="quote-head">
+                <p class="pressed quote-stamp" id="quote-stamp">Intro rate</p>
+                <p class="quote-total fig" id="quote-total">$295</p>
               </div>
-              <p class="addon-meta">Add-on, 3 days</p>
-              <p class="addon-desc">Up to 10 slides, rewritten for clarity and designed to present.</p>
-            </article>
-            <article class="addon">
-              <div class="addon-head">
-                <h4>Brand Starter Kit</h4>
-                <strong class="fig addon-price">$350</strong>
+              <dl class="quote-rows">
+                <div><dt>Sprint</dt><dd class="fig" id="quote-sprint">$295</dd></div>
+                <div><dt>Add-ons</dt><dd class="fig" id="quote-addons">$0</dd></div>
+                <div class="quote-due"><dt>Due to book</dt><dd class="fig" id="quote-due">$147.50</dd></div>
+                <div><dt>Balance at handoff</dt><dd class="fig" id="quote-balance">$147.50</dd></div>
+              </dl>
+              <p class="quote-note">Sprint split 50% to book, 50% at handoff. Add-ons 100% upfront. USDT (ERC-20) or invoice.</p>
+              <p class="visually-hidden" id="quote-live" role="status" aria-live="polite"></p>
+              <div class="quote-actions">
+                <a class="btn btn--ink" id="builder-cta" href="mailto:cheezzyboii@proton.me?subject=Launch%20Sprint%20inquiry%3A%20intro%20rate&amp;body=Scope%3A%20Intro%20rate%20Launch%20Sprint%20(%24295).%0A%0ATarget%20start%3A%20January%202027">Email this scope</a>
+                <button id="builder-reset" class="text-link link-btn" type="button">Reset</button>
               </div>
-              <p class="addon-meta">Add-on, logo and tokens</p>
-              <p class="addon-desc">Logo polish, color tokens, type system, and social templates.</p>
-            </article>
+            </div>
+
             <article class="addon addon--teardown">
               <h4>Start with the $0 teardown.</h4>
               <p>I will send three specific fixes for your current page. No pitch deck required.</p>
@@ -300,8 +340,22 @@
           <h2>From messy draft to launch-ready in one week.</h2>
           <p class="head-note">A tight, predictable rhythm. You always know what is happening, what I need, and what lands next.</p>
         </div>
+        <div class="week-bar">
+          <div class="week-buttons" role="group" aria-label="Jump to a day">
+            <button class="week-day is-active" type="button" data-day="1" aria-pressed="true">Day 1</button>
+            <button class="week-day" type="button" data-day="2" aria-pressed="false">Day 2</button>
+            <button class="week-day" type="button" data-day="3" aria-pressed="false">Day 3</button>
+            <button class="week-day" type="button" data-day="4" aria-pressed="false">Day 4</button>
+            <button class="week-day" type="button" data-day="5" aria-pressed="false">Day 5</button>
+          </div>
+          <div class="week-nav">
+            <button class="text-link link-btn week-step" id="week-prev" type="button" disabled>Previous</button>
+            <button class="text-link link-btn week-step" id="week-next" type="button">Next</button>
+          </div>
+        </div>
+        <p class="week-status" id="week-status" role="status" aria-live="polite">Day 1 of 5: Diagnose. You: 30-minute call and quick notes.</p>
         <ol class="days">
-          <li class="day-row">
+          <li class="day-row is-active" id="day-1" data-day="1">
             <p class="fig day-code">Day 01</p>
             <div class="day-main">
               <h3>Diagnose</h3>
@@ -309,7 +363,7 @@
             </div>
             <p class="you">You: 30-minute call and quick notes</p>
           </li>
-          <li class="day-row">
+          <li class="day-row" id="day-2" data-day="2">
             <p class="fig day-code">Day 02</p>
             <div class="day-main">
               <h3>Copy + wireframe</h3>
@@ -317,7 +371,7 @@
             </div>
             <p class="you">You: a fast thumbs-up</p>
           </li>
-          <li class="day-row">
+          <li class="day-row" id="day-3" data-day="3">
             <p class="fig day-code">Day 03</p>
             <div class="day-main">
               <h3>Design</h3>
@@ -325,7 +379,7 @@
             </div>
             <p class="you">You: stay close to email</p>
           </li>
-          <li class="day-row">
+          <li class="day-row" id="day-4" data-day="4">
             <p class="fig day-code">Day 04</p>
             <div class="day-main">
               <h3>Refine</h3>
@@ -333,7 +387,7 @@
             </div>
             <p class="you">You: one consolidated list</p>
           </li>
-          <li class="day-row">
+          <li class="day-row" id="day-5" data-day="5">
             <p class="fig day-code">Day 05</p>
             <div class="day-main">
               <h3>Handoff</h3>
@@ -400,6 +454,52 @@
         </div>
         <p class="pay-mail"><a href="mailto:cheezzyboii@proton.me">cheezzyboii@proton.me</a> <span class="pay-mail-note">Replies within 24 hours (ET)</span></p>
 
+        <div class="composer stock" id="composer" aria-labelledby="composer-title">
+          <div class="composer-head">
+            <h3 id="composer-title">Draft your note</h3>
+            <p class="composer-lead">Write it here, then open it in your email app or copy it across. Nothing sends from this page.</p>
+          </div>
+          <form id="composer-form" class="composer-form" novalidate>
+            <div class="composer-grid">
+              <div class="composer-fields">
+                <p class="composer-scope"><span class="composer-scope-label">Scope</span> <span id="composer-scope">Intro rate Launch Sprint</span> <a class="text-link composer-edit" href="#pricing">Edit scope</a></p>
+                <div class="field">
+                  <label for="note-name">Your name</label>
+                  <input id="note-name" name="note-name" type="text" autocomplete="name" placeholder="Alex">
+                </div>
+                <div class="field">
+                  <label for="note-start">Target start</label>
+                  <input id="note-start" name="note-start" type="text" value="January 2027">
+                </div>
+                <div class="field field--wide">
+                  <label for="note-launch">What are you launching?</label>
+                  <input id="note-launch" name="note-launch" type="text" placeholder="A B2B analytics tool for finance teams">
+                </div>
+                <div class="field field--wide">
+                  <label for="note-url">Current page or deck</label>
+                  <input id="note-url" name="note-url" type="text" inputmode="url" autocomplete="url" placeholder="https://">
+                </div>
+                <div class="field field--wide">
+                  <label for="note-extra">Anything else?</label>
+                  <textarea id="note-extra" name="note-extra" rows="3" placeholder="Deadline, links, or what is not working on the page."></textarea>
+                </div>
+              </div>
+              <div class="composer-preview">
+                <p class="preview-label">Email preview</p>
+                <p class="preview-meta"><span class="preview-key">To</span> <span class="preview-val">cheezzyboii@proton.me</span></p>
+                <p class="preview-meta"><span class="preview-key">Subject</span> <span class="preview-val" id="preview-subject">Launch Sprint inquiry: intro rate</span></p>
+                <div class="preview-body" id="preview-body">Hi Slate &amp; Signal,&#10;&#10;I would like to book the following:&#10;Scope: Intro rate Launch Sprint.&#10;The live total and payment split follow the scope you choose above.&#10;&#10;Target start: January 2027&#10;&#10;Thanks</div>
+              </div>
+            </div>
+            <div class="composer-actions">
+              <a class="btn btn--ink" id="composer-open" href="mailto:cheezzyboii@proton.me?subject=Launch%20Sprint%20inquiry%3A%20intro%20rate&amp;body=Scope%3A%20Intro%20rate%20Launch%20Sprint%20(%24295).%0A%0ATarget%20start%3A%20January%202027">Open in email app</a>
+              <button class="text-link link-btn" id="composer-copy" type="button">Copy draft</button>
+              <p class="composer-status" id="composer-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+          <p class="composer-note">The draft stays in this browser. Pressing send is up to you.</p>
+        </div>
+
         <aside class="pay-slip stock" aria-labelledby="pay-title">
           <div class="slip-head">
             <div class="slip-title">
@@ -455,7 +555,7 @@
           <p class="footer-mail"><a href="mailto:cheezzyboii@proton.me">cheezzyboii@proton.me</a></p>
           <p class="colophon">© <span id="year">2026</span> Slate &amp; Signal</p>
         </div>
-        <p class="footer-disc">Independent design studio. Pulseboard is a fictional concept sample with illustrative metrics, not a client result. Nothing on this page guarantees income or a specific conversion result. USDT payments are accepted on Ethereum (ERC-20) only and are irreversible.</p>
+        <p class="footer-disc">Independent design studio. Nothing on this page guarantees income or a specific conversion result. USDT payments are accepted on Ethereum (ERC-20) only and are irreversible.</p>
       </div>
       <p class="footer-mark" aria-hidden="true">Slate &amp; Signal</p>
     </div>
